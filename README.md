@@ -140,23 +140,23 @@ Build a career in \*\*Healthcare Data Analytics / Healthcare IT\*\*, with a long
 
 Excel
 
-&#x20; ↓
+ ↓
 
 SQL
 
-&#x20; ↓
+ ↓
 
 Power BI
 
-&#x20; ↓
+ ↓
 
 Healthcare Data Analytics
 
-&#x20; ↓
+ ↓
 
 Epic / Healthcare IT Concepts
 
-&#x20; ↓
+ ↓
 
 Healthcare Data Analyst / Epic Analytics Roles
 
